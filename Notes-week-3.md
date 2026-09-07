@@ -1,7 +1,7 @@
 ## Linux Identity and Permissions  
 
 ---
-Was to identify yourself 
+Ways to identify yourself 
 
 - `id`  Tells you what groups you are apart  
 - `whoami` Tells you what user you are currently logged in on as 
@@ -19,3 +19,7 @@ Was to identify yourself
   - `x` = 1 
 - Permissions for a group and owner is expressed as the sum, so owner permissions rwx as a number would be 7 
 
+### Changing permissions 
+- `chmod` 
+  - Command + New Permission + file / directory 
+  - `chmod 754 thefile.txt`
