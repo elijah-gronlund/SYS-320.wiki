@@ -21,5 +21,15 @@ Ways to identify yourself
 
 ### Changing permissions 
 - `chmod` 
-  - Command + New Permission + file / directory 
-  - `chmod 754 thefile.txt`
+  - Command + New Permission + file / directory <br>
+   `sudo chmod 754 thefile.txt`
+- owner = `rwx`<br>
+- group = `r-x`<br>
+- other = `r--`<br>
+
+---
+
+
+
+
+
