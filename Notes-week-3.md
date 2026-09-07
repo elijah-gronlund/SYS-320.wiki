@@ -47,9 +47,42 @@ The ls command accepts input from the keyboard (stdin), so it knows the redirect
 - We can send it to a file (redirection)
 - we can use the output from one command as an input for another (piping)
 
+---
+
+## Redirecting data streams 
+
+They all have there names but they also have numerical value representation 
+- Stdin = 0 
+- Stdout = 1
+- stderr = 2
 
 
 
+## Redirecting stderr and stdout to the same file 
+
+` ls -l course/fall > fallcoruse.txt 2 > &1 `
+
+- We cam suppress error and output messages by redirecting them to `/dev/null` this is known as the bit bucket 
+
+---
+
+## pipelines 
+
+This allows you to take the output from one command and use that as the input of another command <br>
+Syntax: Command1 | Command2 <br> <br>
+`grep` This is a command that searches a file for a specific pattern or regular expression <br> 
+Syntax: `Command, pattern, File` <br>
+example: `grep "goober" examples.txt` <br><br>
+
+`sort` This allows you to sort a file <br> <br>
+`uniq` Searches sorted lines of text for lines matching a specified pattern or regular expression by default removing all duplicates (only looks and lines next to one another when looking for patterns only looks at adjacent for duplicates)<br>
+Syntax: Command, pipe, uniq command <br>
+Example: `sort inventory.txt | uniq` <br><br>
+`wc` This counts lines words bytes or characters in files or input <br>
+Syntax: wc filename <br><br>
+`cut` This is a command for extracting specific parts of each line of data, consider data in a table format; cut keeps some columns and ignored others <br>
+Syntax: Command + options(delimiters & type of cut) + file <br>
+- default delimiter for this command is going to be TAB (a delimiter is a character or sequence of characters used to mark the boundary between separate pieces of data)
 
 
 
