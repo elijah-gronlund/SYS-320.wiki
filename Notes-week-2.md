@@ -43,12 +43,12 @@ command + starting point + search criteria & matching value/patterns  +  (option
 
 ---
 
-**Redirection 
+** Redirection 
 This command `>` will create a file if it is not there. If it does exist then this will overwrite the file
 This command will create a file if it is not there `>>` However if it is here then it will append the data to the file 
 
 
-**Links
+** Links
 Links give us another way of referencing something 
 this can be using a different name for the same file
 Linux uses two different types of links
