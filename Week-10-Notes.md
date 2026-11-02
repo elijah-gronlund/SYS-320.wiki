@@ -11,3 +11,16 @@
 - System monitoring tools
 - Text processing applications 
 
+```
+hostnamectl
+``` 
+<img width="670" height="345" alt="image" src="https://github.com/user-attachments/assets/d79debcc-fb64-4c5b-b643-546fe49ee3f6" />
+
+
+``` 
+cat /etc/os-release
+```
+<img width="922" height="312" alt="image" src="https://github.com/user-attachments/assets/318c5532-c09f-4e38-8a88-f16eb7632b32" />
+
+
+
