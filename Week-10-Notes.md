@@ -24,3 +24,14 @@ cat /etc/os-release
 
 
 
+## Greping multiple lines from a file
+
+```
+cat /etc/os-release | grep -E "^ID=|PRI"
+```
+
+<img width="887" height="78" alt="image" src="https://github.com/user-attachment/assets/5a0eac66-3214-4c1c-8b17-764bcec80ef8" />
+
+
+
+
